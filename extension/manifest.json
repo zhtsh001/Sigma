@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "minimum_chrome_version": "116",
+  "name": "Sigma · 图片过滤",
+  "description": "在选定的网站上本地识别并遮挡带有性暗示的图片，按需查看原图。",
+  "version": "0.1.0",
+  "content_security_policy": {
+    "extension_pages": "script-src 'self' 'wasm-unsafe-eval'; object-src 'self'"
+  },
+  "permissions": ["storage", "offscreen", "activeTab"],
+  "host_permissions": ["http://*/*", "https://*/*"],
+  "action": { "default_popup": "popup.html" },
+  "background": { "service_worker": "background.js" },
+  "content_scripts": [{
+    "matches": ["http://*/*", "https://*/*"],
+    "run_at": "document_start",
+    "css": ["content.css"],
+    "js": ["content.js"]
+  }]
+}

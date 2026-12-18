@@ -1,0 +1,13 @@
+{
+  "dependencies": {
+    "@tensorflow/tfjs": "4.22.0",
+    "@tensorflow/tfjs-backend-wasm": "4.22.0",
+    "esbuild": "0.28.2",
+    "nsfwjs": "4.3.0"
+  },
+  "name": "sigma",
+  "version": "0.1.0",
+  "scripts": {
+    "build": "node build.mjs"
+  }
+}

@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<title>Sigma</title>
+<link rel="stylesheet" href="popup.css">
+<header><b>Σ</b> Sigma <small>本机识别</small></header>
+<main>
+  <h1 id="site">当前网站</h1>
+  <fieldset disabled>
+    <legend>网站设置</legend>
+    <label><input type="radio" name="mode" value="filter">开启图片过滤</label>
+    <label><input type="radio" name="mode" value="off" checked>关闭过滤</label>
+    <label><input type="radio" name="mode" value="allow">始终放行此站</label>
+  </fieldset>
+  <section>
+    <label for="strength">过滤强度</label>
+    <select id="strength" aria-label="过滤强度">
+      <option value="0.75">宽松</option>
+      <option value="0.55" selected>标准</option>
+      <option value="0.35">严格</option>
+    </select>
+  </section>
+  <p id="note" role="status">强度适用于所有开启过滤的网站。</p>
+</main>
+<script src="popup.js"></script>
+</html>
